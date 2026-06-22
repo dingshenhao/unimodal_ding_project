@@ -1,0 +1,10 @@
+numpy
+pandas
+bottleneck>=1.4.2
+scikit-learn
+transformers>=4.51,<4.58
+sentence-transformers>=3.0
+huggingface-hub>=0.34.0,<1.0
+safetensors
+accelerate
+tqdm

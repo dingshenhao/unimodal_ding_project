@@ -1,0 +1,51 @@
+# large folders
+models/
+excellent_data/
+dataset/
+benchmarks/
+wav/
+only3/
+only1/
+whisper/
+Bert/
+only2/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# logs and outputs
+logs/
+log/
+runs/
+outputs/
+output/
+results/
+result/
+wandb/
+
+# model weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.onnx
+
+# large data files
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# system
+.DS_Store
+third_party/espnet_ssl/egs2/chime7_task1/diar_asr1/run.sh
+third_party/espnet_ssl/egs2/*/diar_asr1/

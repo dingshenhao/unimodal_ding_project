@@ -1,0 +1,6 @@
+CAL(来自transcript) 人数: 250
+RAW 人数: 330
+交集人数: 176
+仅 RAW:  154
+仅 CAL:  74
+transcript里存在但磁盘找不到的音频条数: 0

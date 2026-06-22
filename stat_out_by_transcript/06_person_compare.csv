@@ -1,0 +1,405 @@
+﻿person_key,raw_audio_count,raw_tasks,raw_roots,cal_segment_count,cal_tasks,cal_dir_count,tasks_only_in_raw,tasks_only_in_cal,cal_example_paths
+1,4,倒数 | 句重 | 图描 | 语流,excellent_data,53,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/1 倒数_segments/1 倒数_1.wav | dataset/wav/1 句重_segments/1 句重_1.wav | dataset/wav/1 句重_segments/1 句重_2.wav
+2,4,倒数 | 句重 | 图描 | 语流,excellent_data,105,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/2 倒数_segments/2 倒数_1.wav | dataset/wav/2 倒数_segments/2 倒数_2.wav | dataset/wav/2 倒数_segments/2 倒数_3.wav
+2502021,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+2502022,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+2502023,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+2502024,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+2502025,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+2502027,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+2502028,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+2502039,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020510,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020511,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020512,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020513,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020514,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020515,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020516,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020517,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020518,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020919,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+25020920,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+BC002,1,语流,only1,0,,0,语流,,
+BC004,1,语流,only1,0,,0,语流,,
+BC018,1,语流,only1,0,,0,语流,,
+BC019,1,语流,only1,0,,0,语流,,
+BIMZ011,1,语流,only1,0,,0,语流,,
+BJMZ015,1,语流,only1,0,,0,语流,,
+BJMZ022,1,语流,only1,0,,0,语流,,
+BJMZ023,1,语流,only1,0,,0,语流,,
+BJMZ024,1,语流,only1,0,,0,语流,,
+BJMZ045,1,语流,only1,0,,0,语流,,
+BJXW011,1,语流,only1,0,,0,语流,,
+BJXW012,1,语流,only1,0,,0,语流,,
+BJXW014,1,语流,only1,0,,0,语流,,
+BJXW025,1,语流,only1,0,,0,语流,,
+BJXW083,1,语流,only1,0,,0,语流,,
+BJXW087,1,语流,only1,0,,0,语流,,
+DF009,1,语流,only1,0,,0,语流,,
+DF013,1,语流,only1,0,,0,语流,,
+DF018,1,语流,only1,0,,0,语流,,
+DF031,1,语流,only1,0,,0,语流,,
+DF043,1,语流,only1,0,,0,语流,,
+DF045,1,语流,only1,0,,0,语流,,
+PD016,1,语流,only1,0,,0,语流,,
+PD020,1,语流,only1,0,,0,语流,,
+PD022,1,语流,only1,0,,0,语流,,
+PD025,1,语流,only1,0,,0,语流,,
+PD027,1,语流,only1,0,,0,语流,,
+PD033,1,语流,only1,0,,0,语流,,
+PD042,1,语流,only1,0,,0,语流,,
+PD049,1,语流,only1,0,,0,语流,,
+PD053,1,语流,only1,0,,0,语流,,
+PD054,1,语流,only1,0,,0,语流,,
+PD055,1,语流,only1,0,,0,语流,,
+PD056,1,语流,only1,0,,0,语流,,
+PD061,1,语流,only1,0,,0,语流,,
+PD065,1,语流,only1,0,,0,语流,,
+PD066,1,语流,only1,0,,0,语流,,
+PD067,1,语流,only1,0,,0,语流,,
+PD068,1,语流,only1,0,,0,语流,,
+丁志国,4,倒数 | 句重 | 图描 | 语流,excellent_data,172,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231115_丁志国 男  倒数.wav_segments/231115_丁志国 男  倒数.wav_1.wav | dataset/wav/231115_丁志国 男  倒数.wav_segments/231115_丁志国 男  倒数.wav_2.wav | dataset/wav/231115_丁志国 男  倒数.wav_segments/231115_丁志国 男  倒数.wav_3.wav
+丁桂凤,4,倒数 | 句重 | 图描 | 语流,excellent_data,53,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231015 丁桂凤 倒数_segments/231015 丁桂凤 倒数_2.wav | dataset/wav/231015 丁桂凤 倒数_segments/231015 丁桂凤 倒数_3.wav | dataset/wav/231015 丁桂凤 句重_segments/231015 丁桂凤 句重_1.wav
+丁酉生,4,倒数 | 句重 | 图描 | 语流,excellent_data,63,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/丁酉生 倒数_segments/丁酉生 倒数_1.wav | dataset/wav/丁酉生 倒数_segments/丁酉生 倒数_2.wav | dataset/wav/丁酉生 倒数_segments/丁酉生 倒数_3.wav
+严奶奶一院,4,倒数 | 句重 | 图描 | 语流,excellent_data,14,倒数 | 图描 | 语流,3,句重,,dataset/wav/231102_严奶奶一院 女 97岁 倒数 (2).wav_segments/231102_严奶奶一院 女 97岁 倒数 (2).wav_1.wav | dataset/wav/231102_严奶奶一院 女 97岁 倒数 (2).wav_segments/231102_严奶奶一院 女 97岁 倒数 (2).wav_2.wav | dataset/wav/231102_严奶奶一院 女 97岁 图描.wav_segments/231102_严奶奶一院 女 97岁 图描.wav_1.wav
+严翠芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+为完成任务,0,,,24,,1,,,dataset/wav/黎优娣 女 为完成任务_segments/黎优娣 女 为完成任务_1.wav | dataset/wav/黎优娣 女 为完成任务_segments/黎优娣 女 为完成任务_2.wav | dataset/wav/黎优娣 女 为完成任务_segments/黎优娣 女 为完成任务_3.wav
+乔国宝,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+于励,2,图描 | 语流,only2,26,倒数,1,图描 | 语流,倒数,dataset/wav/231012 于励 倒数_segments/231012 于励 倒数_1.wav | dataset/wav/231012 于励 倒数_segments/231012 于励 倒数_2.wav | dataset/wav/231012 于励 倒数_segments/231012 于励 倒数_3.wav
+付后红,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+任利英,4,倒数 | 句重 | 图描 | 语流,excellent_data,12,图描,1,倒数 | 句重 | 语流,,dataset/wav/231025 任利英 图描_segments/231025 任利英 图描_3.wav | dataset/wav/231025 任利英 图描_segments/231025 任利英 图描_4.wav | dataset/wav/231025 任利英 图描_segments/231025 任利英 图描_5.wav
+任和平,4,倒数 | 句重 | 图描 | 语流,excellent_data,75,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/任和平 倒数_segments/任和平 倒数_1.wav | dataset/wav/任和平 倒数_segments/任和平 倒数_2.wav | dataset/wav/任和平 倒数_segments/任和平 倒数_3.wav
+何阿姨,4,倒数 | 句重 | 图描 | 语流,excellent_data,92,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231012 何阿姨 倒数_segments/231012 何阿姨 倒数_1.wav | dataset/wav/231012 何阿姨 倒数_segments/231012 何阿姨 倒数_2.wav | dataset/wav/231012 何阿姨 倒数_segments/231012 何阿姨 倒数_3.wav
+何雪芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,30,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/何雪芬 倒数_segments/何雪芬 倒数_1.wav | dataset/wav/何雪芬 句重_segments/何雪芬 句重_1.wav | dataset/wav/何雪芬 句重_segments/何雪芬 句重_2.wav
+余小珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+余康富,0,,,50,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231116_余康富 男 倒数_segments/231116_余康富 男 倒数_1.wav | dataset/wav/231116_余康富 男 倒数_segments/231116_余康富 男 倒数_2.wav | dataset/wav/231116_余康富 男 倒数_segments/231116_余康富 男 倒数_3.wav
+余桂梅,4,倒数 | 句重 | 图描 | 语流,excellent_data,20,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231102_余桂梅 女 52岁 倒数.wav_segments/231102_余桂梅 女 52岁 倒数.wav_1.wav | dataset/wav/231102_余桂梅 女 52岁 倒数.wav_segments/231102_余桂梅 女 52岁 倒数.wav_2.wav | dataset/wav/231102_余桂梅 女 52岁 句重.wav_segments/231102_余桂梅 女 52岁 句重.wav_1.wav
+余海清,4,倒数 | 句重 | 图描 | 语流,excellent_data,48,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/余海清 倒数_segments/余海清 倒数_1.wav | dataset/wav/余海清 倒数_segments/余海清 倒数_2.wav | dataset/wav/余海清 句重_segments/余海清 句重_1.wav
+余海珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+余福敏,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+侯佩珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,72,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231115_侯佩珍 女 倒数.wav_segments/231115_侯佩珍 女 倒数.wav_1.wav | dataset/wav/231115_侯佩珍 女 倒数.wav_segments/231115_侯佩珍 女 倒数.wav_2.wav | dataset/wav/231115_侯佩珍 女 句重.wav_segments/231115_侯佩珍 女 句重.wav_1.wav
+俞亚芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+俞惠利,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+俞苏琴,2,图描 | 语流,only2,16,图描 | 语流,2,,,dataset/wav/俞苏琴 图描_segments/俞苏琴 图描_1.wav | dataset/wav/俞苏琴 图描_segments/俞苏琴 图描_2.wav | dataset/wav/俞苏琴 图描_segments/俞苏琴 图描_3.wav
+倪福实,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+倪福成,4,倒数 | 句重 | 图描 | 语流,excellent_data,58,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_倪福成 男 倒数_segments/231213_倪福成 男 倒数_1.wav | dataset/wav/231213_倪福成 男 倒数_segments/231213_倪福成 男 倒数_2.wav | dataset/wav/231213_倪福成 男 倒数_segments/231213_倪福成 男 倒数_3.wav
+傅菊芬,2,倒数 | 句重,only2,0,,0,倒数 | 句重,,
+冯妙娥,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+冯桂娣,1,句重,only1,0,,0,句重,,
+凌云元苏,2,句重 | 图描,only2,18,句重 | 图描,2,,,dataset/wav/231012 凌云元苏 句重_segments/231012 凌云元苏 句重_1.wav | dataset/wav/231012 凌云元苏 句重_segments/231012 凌云元苏 句重_2.wav | dataset/wav/231012 凌云元苏 句重_segments/231012 凌云元苏 句重_3.wav
+刘双妃,4,倒数 | 句重 | 图描 | 语流,excellent_data,58,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/刘双妃 倒数_segments/刘双妃 倒数_1.wav | dataset/wav/刘双妃 倒数_segments/刘双妃 倒数_2.wav | dataset/wav/刘双妃 倒数_segments/刘双妃 倒数_3.wav
+刘崇喜,4,倒数 | 句重 | 图描 | 语流,excellent_data,43,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/刘崇喜 倒数_segments/刘崇喜 倒数_1.wav | dataset/wav/刘崇喜 倒数_segments/刘崇喜 倒数_2.wav | dataset/wav/刘崇喜 倒数_segments/刘崇喜 倒数_3.wav
+刘敏芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,53,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231012 刘敏芬 倒数_segments/231012 刘敏芬 倒数_1.wav | dataset/wav/231012 刘敏芬 倒数_segments/231012 刘敏芬 倒数_2.wav | dataset/wav/231012 刘敏芬 句重_segments/231012 刘敏芬 句重_1.wav
+刘春连,4,倒数 | 句重 | 图描 | 语流,excellent_data,48,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/刘春连 倒数_segments/刘春连 倒数_1.wav | dataset/wav/刘春连 倒数_segments/刘春连 倒数_2.wav | dataset/wav/刘春连 倒数_segments/刘春连 倒数_3.wav
+刘玉勤,4,倒数 | 句重 | 图描 | 语流,excellent_data,61,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/刘玉勤 倒数_segments/刘玉勤 倒数_1.wav | dataset/wav/刘玉勤 倒数_segments/刘玉勤 倒数_2.wav | dataset/wav/刘玉勤 倒数_segments/刘玉勤 倒数_3.wav
+刘珍彩,4,倒数 | 句重 | 图描 | 语流,excellent_data,52,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231014 刘珍彩 倒数_segments/231014 刘珍彩 倒数_1.wav | dataset/wav/231014 刘珍彩 倒数_segments/231014 刘珍彩 倒数_2.wav | dataset/wav/231014 刘珍彩 倒数_segments/231014 刘珍彩 倒数_3.wav
+刘生军,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+包启文,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+包月芬,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+包珠花,2,句重 | 语流,only2,15,句重 | 语流,2,,,dataset/wav/包珠花 句重_segments/包珠花 句重_1.wav | dataset/wav/包珠花 句重_segments/包珠花 句重_2.wav | dataset/wav/包珠花 语流_segments/包珠花 语流_1.wav
+包莉娥,0,,,90,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_包莉娥 女  倒数.wav_segments/231115_包莉娥 女  倒数.wav_1.wav | dataset/wav/231115_包莉娥 女  倒数.wav_segments/231115_包莉娥 女  倒数.wav_2.wav | dataset/wav/231115_包莉娥 女  倒数.wav_segments/231115_包莉娥 女  倒数.wav_3.wav
+包裕忠,4,倒数 | 句重 | 图描 | 语流,excellent_data,87,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_包裕忠 男  倒数_segments/231127_包裕忠 男  倒数_1.wav | dataset/wav/231127_包裕忠 男  倒数_segments/231127_包裕忠 男  倒数_2.wav | dataset/wav/231127_包裕忠 男  倒数_segments/231127_包裕忠 男  倒数_3.wav
+包阿林,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+化海,4,倒数 | 句重 | 图描 | 语流,excellent_data,62,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231017 化海 正常  倒数_segments/231017 化海 正常  倒数_1.wav | dataset/wav/231017 化海 正常  倒数_segments/231017 化海 正常  倒数_2.wav | dataset/wav/231017 化海 正常  倒数_segments/231017 化海 正常  倒数_3.wav
+单晓红,4,倒数 | 句重 | 图描 | 语流,excellent_data,61,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/单晓红 倒数_segments/单晓红 倒数_1.wav | dataset/wav/单晓红 句重_segments/单晓红 句重_1.wav | dataset/wav/单晓红 句重_segments/单晓红 句重_2.wav
+单珍珠,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+史元英,4,倒数 | 句重 | 图描 | 语流,excellent_data,37,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/史元英 倒数_segments/史元英 倒数_1.wav | dataset/wav/史元英 倒数_segments/史元英 倒数_2.wav | dataset/wav/史元英 倒数_segments/史元英 倒数_3.wav
+史满菊,0,,,39,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231109_史满菊 女 倒数.wav_segments/231109_史满菊 女 倒数.wav_1.wav | dataset/wav/231109_史满菊 女 倒数.wav_segments/231109_史满菊 女 倒数.wav_2.wav | dataset/wav/231109_史满菊 女 倒数.wav_segments/231109_史满菊 女 倒数.wav_3.wav
+史素琴,4,倒数 | 句重 | 图描 | 语流,excellent_data,112,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/史素琴 倒数_segments/史素琴 倒数_1.wav | dataset/wav/史素琴 倒数_segments/史素琴 倒数_2.wav | dataset/wav/史素琴 倒数_segments/史素琴 倒数_3.wav
+史芸云,0,,,9,倒数 | 句重,2,,倒数 | 句重,dataset/wav/史芸云 倒数_segments/史芸云 倒数_1.wav | dataset/wav/史芸云 倒数_segments/史芸云 倒数_2.wav | dataset/wav/史芸云 倒数_segments/史芸云 倒数_3.wav
+叶中美,4,倒数 | 句重 | 图描 | 语流,excellent_data,84,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/叶中美 倒数_segments/叶中美 倒数_1.wav | dataset/wav/叶中美 倒数_segments/叶中美 倒数_2.wav | dataset/wav/叶中美 倒数_segments/叶中美 倒数_3.wav
+叶元章,4,倒数 | 句重 | 图描 | 语流,excellent_data,35,倒数 | 句重 | 图描,3,语流,,dataset/wav/231012 叶元章 倒数_segments/231012 叶元章 倒数_1.wav | dataset/wav/231012 叶元章 倒数_segments/231012 叶元章 倒数_2.wav | dataset/wav/231012 叶元章 倒数_segments/231012 叶元章 倒数_3.wav
+叶根英,4,倒数 | 句重 | 图描 | 语流,excellent_data,76,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/叶根英 倒数_segments/叶根英 倒数_1.wav | dataset/wav/叶根英 倒数_segments/叶根英 倒数_2.wav | dataset/wav/叶根英 倒数_segments/叶根英 倒数_3.wav
+叶荷娣,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+叶金华,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+名字,0,,,3,倒数,1,,倒数,dataset/wav/名字？ 倒数_segments/名字？ 倒数_1.wav | dataset/wav/名字？ 倒数_segments/名字？ 倒数_2.wav | dataset/wav/名字？ 倒数_segments/名字？ 倒数_3.wav
+吴德梅,4,倒数 | 句重 | 图描 | 语流,excellent_data,89,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/吴德梅 倒数_segments/吴德梅 倒数_1.wav | dataset/wav/吴德梅 倒数_segments/吴德梅 倒数_2.wav | dataset/wav/吴德梅 倒数_segments/吴德梅 倒数_3.wav
+吴梅娟,4,倒数 | 句重 | 图描 | 语流,excellent_data,76,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/吴梅娟 倒数_segments/吴梅娟 倒数_1.wav | dataset/wav/吴梅娟 倒数_segments/吴梅娟 倒数_2.wav | dataset/wav/吴梅娟 倒数_segments/吴梅娟 倒数_3.wav
+吴爱萍,0,,,39,倒数 | 句重 | 语流,3,,倒数 | 句重 | 语流,dataset/wav/吴爱萍 倒数_segments/吴爱萍 倒数_1.wav | dataset/wav/吴爱萍 倒数_segments/吴爱萍 倒数_2.wav | dataset/wav/吴爱萍 倒数_segments/吴爱萍 倒数_3.wav
+吴祥祝,4,倒数 | 句重 | 图描 | 语流,excellent_data,49,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_吴祥祝 女 倒数_segments/231127_吴祥祝 女 倒数_1.wav | dataset/wav/231127_吴祥祝 女 倒数_segments/231127_吴祥祝 女 倒数_2.wav | dataset/wav/231127_吴祥祝 女 句重_segments/231127_吴祥祝 女 句重_1.wav
+吴立香,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+吴素,4,倒数 | 句重 | 图描 | 语流,excellent_data,82,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/吴素 倒数_segments/吴素 倒数_1.wav | dataset/wav/吴素 倒数_segments/吴素 倒数_2.wav | dataset/wav/吴素 倒数_segments/吴素 倒数_3.wav
+吴绍博,4,倒数 | 句重 | 图描 | 语流,excellent_data,126,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231115_吴绍博 男 倒数.wav_segments/231115_吴绍博 男 倒数.wav_1.wav | dataset/wav/231115_吴绍博 男 倒数.wav_segments/231115_吴绍博 男 倒数.wav_2.wav | dataset/wav/231115_吴绍博 男 倒数.wav_segments/231115_吴绍博 男 倒数.wav_3.wav
+吴雅素,4,倒数 | 句重 | 图描 | 语流,excellent_data,83,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231211_吴雅素 女 倒数_segments/231211_吴雅素 女 倒数_1.wav | dataset/wav/231211_吴雅素 女 倒数_segments/231211_吴雅素 女 倒数_2.wav | dataset/wav/231211_吴雅素 女 倒数_segments/231211_吴雅素 女 倒数_3.wav
+周亚娟,0,,,34,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231109_周亚娟 女  句重.wav_segments/231109_周亚娟 女  句重.wav_1.wav | dataset/wav/231109_周亚娟 女  句重.wav_segments/231109_周亚娟 女  句重.wav_2.wav | dataset/wav/231109_周亚娟 女  句重.wav_segments/231109_周亚娟 女  句重.wav_3.wav
+周亚芬,0,,,70,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_周亚芬 女 倒数_segments/231115_周亚芬 女 倒数_1.wav | dataset/wav/231115_周亚芬 女 倒数_segments/231115_周亚芬 女 倒数_2.wav | dataset/wav/231115_周亚芬 女 倒数_segments/231115_周亚芬 女 倒数_3.wav
+周朋,4,倒数 | 句重 | 图描 | 语流,excellent_data,79,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/周朋 倒数_segments/周朋 倒数_1.wav | dataset/wav/周朋 倒数_segments/周朋 倒数_2.wav | dataset/wav/周朋 倒数_segments/周朋 倒数_3.wav
+商下清,1,语流,only1,23,语流,1,,,dataset/wav/商下清 语流_segments/商下清 语流_1.wav | dataset/wav/商下清 语流_segments/商下清 语流_2.wav | dataset/wav/商下清 语流_segments/商下清 语流_3.wav
+孙友英,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+孙国民,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+孙智林,3,句重 | 图描 | 语流,only3,49,句重 | 图描 | 语流,3,,,dataset/wav/孙智林 句重_segments/孙智林 句重_1.wav | dataset/wav/孙智林 句重_segments/孙智林 句重_2.wav | dataset/wav/孙智林 句重_segments/孙智林 句重_3.wav
+孙殷付,4,倒数 | 句重 | 图描 | 语流,excellent_data,70,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/孙殷付 倒数_segments/孙殷付 倒数_1.wav | dataset/wav/孙殷付 倒数_segments/孙殷付 倒数_2.wav | dataset/wav/孙殷付 倒数_segments/孙殷付 倒数_3.wav
+孙永芳,4,倒数 | 句重 | 图描 | 语流,excellent_data,63,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/孙永芳 倒数_segments/孙永芳 倒数_1.wav | dataset/wav/孙永芳 倒数_segments/孙永芳 倒数_2.wav | dataset/wav/孙永芳 倒数_segments/孙永芳 倒数_3.wav
+孙秦坤,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+孙美娟,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+季忠青,4,倒数 | 句重 | 图描 | 语流,excellent_data,211,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231115_季忠青 男 倒数.wav_segments/231115_季忠青 男 倒数.wav_1.wav | dataset/wav/231115_季忠青 男 倒数.wav_segments/231115_季忠青 男 倒数.wav_2.wav | dataset/wav/231115_季忠青 男 倒数.wav_segments/231115_季忠青 男 倒数.wav_3.wav
+宋泽莲,4,倒数 | 句重 | 图描 | 语流,excellent_data,92,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/宋泽莲 倒数_segments/宋泽莲 倒数_1.wav | dataset/wav/宋泽莲 倒数_segments/宋泽莲 倒数_2.wav | dataset/wav/宋泽莲 倒数_segments/宋泽莲 倒数_3.wav
+尹长琴,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+展清福,2,倒数 | 图描,only2,11,倒数 | 图描,2,,,dataset/wav/231012 展清福 倒数_segments/231012 展清福 倒数_1.wav | dataset/wav/231012 展清福 倒数_segments/231012 展清福 倒数_2.wav | dataset/wav/231012 展清福 图描_segments/231012 展清福 图描_1.wav
+崔文泰,4,倒数 | 句重 | 图描 | 语流,excellent_data,28,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231211_崔文泰 男 倒数_segments/231211_崔文泰 男 倒数_1.wav | dataset/wav/231211_崔文泰 男 倒数_segments/231211_崔文泰 男 倒数_2.wav | dataset/wav/231211_崔文泰 男 句重_segments/231211_崔文泰 男 句重_1.wav
+崔维芳,4,倒数 | 句重 | 图描 | 语流,excellent_data,65,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_崔维芳 女 倒数_segments/231213_崔维芳 女 倒数_1.wav | dataset/wav/231213_崔维芳 女 倒数_segments/231213_崔维芳 女 倒数_2.wav | dataset/wav/231213_崔维芳 女 倒数_segments/231213_崔维芳 女 倒数_3.wav
+床护工,4,倒数 | 句重 | 图描 | 语流,excellent_data,24,图描 | 语流,2,倒数 | 句重,,dataset/wav/231025 32床护工 女 图描_segments/231025 32床护工 女 图描_1.wav | dataset/wav/231025 32床护工 女 图描_segments/231025 32床护工 女 图描_2.wav | dataset/wav/231025 32床护工 女 图描_segments/231025 32床护工 女 图描_3.wav
+应松权,2,倒数 | 句重,only2,22,倒数 | 句重,2,,,dataset/wav/231012 应松权 正常 倒数_segments/231012 应松权 正常 倒数_1.wav | dataset/wav/231012 应松权 正常 倒数_segments/231012 应松权 正常 倒数_2.wav | dataset/wav/231012 应松权 正常 倒数_segments/231012 应松权 正常 倒数_3.wav
+应秀应,0,,,26,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/应秀应 倒数_segments/应秀应 倒数_1.wav | dataset/wav/应秀应 倒数_segments/应秀应 倒数_2.wav | dataset/wav/应秀应 倒数_segments/应秀应 倒数_3.wav
+康复医院体检,0,,,40,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/康复医院体检 倒数_segments/康复医院体检 倒数_1.wav | dataset/wav/康复医院体检 倒数_segments/康复医院体检 倒数_2.wav | dataset/wav/康复医院体检 倒数_segments/康复医院体检 倒数_3.wav
+张,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+张会萍,4,倒数 | 句重 | 图描 | 语流,excellent_data,35,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张会萍 倒数_segments/张会萍 倒数_1.wav | dataset/wav/张会萍 倒数_segments/张会萍 倒数_2.wav | dataset/wav/张会萍 句重_segments/张会萍 句重_1.wav
+张佩珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,39,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231013 张佩珍  倒数_segments/231013 张佩珍  倒数_1.wav | dataset/wav/231013 张佩珍  图描_segments/231013 张佩珍  图描_1.wav | dataset/wav/231013 张佩珍  图描_segments/231013 张佩珍  图描_2.wav
+张兆德,4,倒数 | 句重 | 图描 | 语流,excellent_data,57,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231206_张兆德 男  倒数_segments/231206_张兆德 男  倒数_1.wav | dataset/wav/231206_张兆德 男  倒数_segments/231206_张兆德 男  倒数_2.wav | dataset/wav/231206_张兆德 男  倒数_segments/231206_张兆德 男  倒数_3.wav
+张兴华,4,倒数 | 句重 | 图描 | 语流,excellent_data,46,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张兴华 倒数_segments/张兴华 倒数_1.wav | dataset/wav/张兴华 倒数_segments/张兴华 倒数_2.wav | dataset/wav/张兴华 句重_segments/张兴华 句重_1.wav
+张家芳,0,,,65,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/张家芳 倒数_segments/张家芳 倒数_1.wav | dataset/wav/张家芳 倒数_segments/张家芳 倒数_2.wav | dataset/wav/张家芳 倒数_segments/张家芳 倒数_3.wav
+张小英,4,倒数 | 句重 | 图描 | 语流,excellent_data,73,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张小英 倒数_segments/张小英 倒数_1.wav | dataset/wav/张小英 倒数_segments/张小英 倒数_2.wav | dataset/wav/张小英 倒数_segments/张小英 倒数_3.wav
+张志恩,4,倒数 | 句重 | 图描 | 语流,excellent_data,93,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张志恩 倒数_segments/张志恩 倒数_1.wav | dataset/wav/张志恩 倒数_segments/张志恩 倒数_2.wav | dataset/wav/张志恩 倒数_segments/张志恩 倒数_3.wav
+张新芳,4,倒数 | 句重 | 图描 | 语流,excellent_data,29,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_张新芳 女  图描_segments/231127_张新芳 女  图描_1.wav | dataset/wav/231127_张新芳 女  图描_segments/231127_张新芳 女  图描_2.wav | dataset/wav/231127_张新芳 女  图描_segments/231127_张新芳 女  图描_3.wav
+张林萍,4,倒数 | 句重 | 图描 | 语流,excellent_data,42,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张林萍 倒数_segments/张林萍 倒数_1.wav | dataset/wav/张林萍 倒数_segments/张林萍 倒数_2.wav | dataset/wav/张林萍 倒数_segments/张林萍 倒数_3.wav
+张桂琴,4,倒数 | 句重 | 图描 | 语流,excellent_data,83,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张桂琴 倒数_segments/张桂琴 倒数_1.wav | dataset/wav/张桂琴 倒数_segments/张桂琴 倒数_2.wav | dataset/wav/张桂琴 倒数_segments/张桂琴 倒数_3.wav
+张永锁,4,倒数 | 句重 | 图描 | 语流,excellent_data,88,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张永锁 倒数_segments/张永锁 倒数_1.wav | dataset/wav/张永锁 倒数_segments/张永锁 倒数_2.wav | dataset/wav/张永锁 倒数_segments/张永锁 倒数_3.wav
+张爱姑,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+张爱春,0,,,73,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_张爱春 女 倒数_segments/231115_张爱春 女 倒数_1.wav | dataset/wav/231115_张爱春 女 倒数_segments/231115_张爱春 女 倒数_2.wav | dataset/wav/231115_张爱春 女 倒数_segments/231115_张爱春 女 倒数_3.wav
+张玉书,4,倒数 | 句重 | 图描 | 语流,excellent_data,55,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张玉书 倒数_segments/张玉书 倒数_1.wav | dataset/wav/张玉书 倒数_segments/张玉书 倒数_2.wav | dataset/wav/张玉书 句重_segments/张玉书 句重_1.wav
+张玲芝,0,,,70,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/张玲芝 倒数_segments/张玲芝 倒数_1.wav | dataset/wav/张玲芝 倒数_segments/张玲芝 倒数_2.wav | dataset/wav/张玲芝 倒数_segments/张玲芝 倒数_3.wav
+张瑞珠,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+张秀娣,0,,,66,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/张秀娣 倒数_segments/张秀娣 倒数_1.wav | dataset/wav/张秀娣 倒数_segments/张秀娣 倒数_2.wav | dataset/wav/张秀娣 倒数_segments/张秀娣 倒数_3.wav
+张秀芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,41,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张秀芬 倒数_segments/张秀芬 倒数_1.wav | dataset/wav/张秀芬 倒数_segments/张秀芬 倒数_2.wav | dataset/wav/张秀芬 句重_segments/张秀芬 句重_1.wav
+张秀英,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+张素恩,4,倒数 | 句重 | 图描 | 语流,excellent_data,53,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231011 张素恩  中度 倒数_segments/231011 张素恩  中度 倒数_1.wav | dataset/wav/231011 张素恩  中度 句重_segments/231011 张素恩  中度 句重_1.wav | dataset/wav/231011 张素恩  中度 句重_segments/231011 张素恩  中度 句重_4.wav
+张结,4,倒数 | 句重 | 图描 | 语流,excellent_data,66,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/张结 倒数_segments/张结 倒数_1.wav | dataset/wav/张结 倒数_segments/张结 倒数_2.wav | dataset/wav/张结 倒数_segments/张结 倒数_3.wav
+张美丽,0,,,32,图描 | 语流,2,,图描 | 语流,dataset/wav/张美丽 图描  方言_segments/张美丽 图描  方言_1.wav | dataset/wav/张美丽 图描  方言_segments/张美丽 图描  方言_2.wav | dataset/wav/张美丽 图描  方言_segments/张美丽 图描  方言_3.wav
+张雨民,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+彭代玉,4,倒数 | 句重 | 图描 | 语流,excellent_data,62,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_彭代玉 女 倒数_segments/231127_彭代玉 女 倒数_1.wav | dataset/wav/231127_彭代玉 女 倒数_segments/231127_彭代玉 女 倒数_2.wav | dataset/wav/231127_彭代玉 女 倒数_segments/231127_彭代玉 女 倒数_3.wav
+徐克平,4,倒数 | 句重 | 图描 | 语流,excellent_data,42,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/徐克平  语流_segments/徐克平  语流_1.wav | dataset/wav/徐克平  语流_segments/徐克平  语流_2.wav | dataset/wav/徐克平  语流_segments/徐克平  语流_3.wav
+徐君玉,3,倒数 | 句重 | 图描,only3,55,倒数 | 句重 | 图描,3,,,dataset/wav/231011 徐君玉 倒数_segments/231011 徐君玉 倒数_1.wav | dataset/wav/231011 徐君玉 倒数_segments/231011 徐君玉 倒数_2.wav | dataset/wav/231011 徐君玉 倒数_segments/231011 徐君玉 倒数_3.wav
+徐爱娣,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+徐琬儿,4,倒数 | 句重 | 图描 | 语流,excellent_data,68,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_徐琬儿 女 倒数_segments/231213_徐琬儿 女 倒数_1.wav | dataset/wav/231213_徐琬儿 女 倒数_segments/231213_徐琬儿 女 倒数_2.wav | dataset/wav/231213_徐琬儿 女 倒数_segments/231213_徐琬儿 女 倒数_3.wav
+徐生祥,0,,,49,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231116_徐生祥 男  语流_segments/231116_徐生祥 男  语流_1.wav | dataset/wav/231116_徐生祥 男  语流_segments/231116_徐生祥 男  语流_2.wav | dataset/wav/231116_徐生祥 男  语流_segments/231116_徐生祥 男  语流_3.wav
+徐百其,4,倒数 | 句重 | 图描 | 语流,excellent_data,38,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231211_徐百其 男 倒数_segments/231211_徐百其 男 倒数_1.wav | dataset/wav/231211_徐百其 男 倒数_segments/231211_徐百其 男 倒数_2.wav | dataset/wav/231211_徐百其 男 倒数_segments/231211_徐百其 男 倒数_3.wav
+徐礼国,0,,,41,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_徐礼国 男  倒数.wav_segments/231115_徐礼国 男  倒数.wav_1.wav | dataset/wav/231115_徐礼国 男  倒数.wav_segments/231115_徐礼国 男  倒数.wav_2.wav | dataset/wav/231115_徐礼国 男  倒数.wav_segments/231115_徐礼国 男  倒数.wav_3.wav
+徐福君,0,,,42,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231116_徐福君 女 倒数_segments/231116_徐福君 女 倒数_1.wav | dataset/wav/231116_徐福君 女 倒数_segments/231116_徐福君 女 倒数_2.wav | dataset/wav/231116_徐福君 女 倒数_segments/231116_徐福君 女 倒数_3.wav
+徐翠菊,0,,,17,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231107_徐翠菊 女 倒数.wav_segments/231107_徐翠菊 女 倒数.wav_30.wav | dataset/wav/231107_徐翠菊 女 倒数.wav_segments/231107_徐翠菊 女 倒数.wav_31.wav | dataset/wav/231107_徐翠菊 女 倒数.wav_segments/231107_徐翠菊 女 倒数.wav_32.wav
+成爱珍,0,,,166,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_成爱珍 女 倒数.wav_segments/231115_成爱珍 女 倒数.wav_1.wav | dataset/wav/231115_成爱珍 女 倒数.wav_segments/231115_成爱珍 女 倒数.wav_2.wav | dataset/wav/231115_成爱珍 女 倒数.wav_segments/231115_成爱珍 女 倒数.wav_3.wav
+戴梅君,4,倒数 | 句重 | 图描 | 语流,excellent_data,47,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/戴梅君 倒数_segments/戴梅君 倒数_1.wav | dataset/wav/戴梅君 句重_segments/戴梅君 句重_1.wav | dataset/wav/戴梅君 句重_segments/戴梅君 句重_2.wav
+支静珠,4,倒数 | 句重 | 图描 | 语流,excellent_data,60,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231014 支静珠 倒数_segments/231014 支静珠 倒数_1.wav | dataset/wav/231014 支静珠 倒数_segments/231014 支静珠 倒数_2.wav | dataset/wav/231014 支静珠 倒数_segments/231014 支静珠 倒数_3.wav
+方素娣,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+施惠珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,41,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231013 施惠珍 倒数_segments/231013 施惠珍 倒数_1.wav | dataset/wav/231013 施惠珍 倒数_segments/231013 施惠珍 倒数_2.wav | dataset/wav/231013 施惠珍 倒数_segments/231013 施惠珍 倒数_3.wav
+曹奉明,4,倒数 | 句重 | 图描 | 语流,excellent_data,62,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/曹奉明 倒数_segments/曹奉明 倒数_1.wav | dataset/wav/曹奉明 倒数_segments/曹奉明 倒数_2.wav | dataset/wav/曹奉明 倒数_segments/曹奉明 倒数_3.wav
+朱信义,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+朱立军,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+朱良青,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+朱赛雁,4,倒数 | 句重 | 图描 | 语流,excellent_data,63,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/朱赛雁 倒数_segments/朱赛雁 倒数_1.wav | dataset/wav/朱赛雁 倒数_segments/朱赛雁 倒数_2.wav | dataset/wav/朱赛雁 倒数_segments/朱赛雁 倒数_3.wav
+李三星,0,,,63,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/李三星 倒数_segments/李三星 倒数_1.wav | dataset/wav/李三星 倒数_segments/李三星 倒数_2.wav | dataset/wav/李三星 倒数_segments/李三星 倒数_3.wav
+李亚琴,4,倒数 | 句重 | 图描 | 语流,excellent_data,63,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/李亚琴？ 倒数_segments/李亚琴？ 倒数_1.wav | dataset/wav/李亚琴？ 倒数_segments/李亚琴？ 倒数_2.wav | dataset/wav/李亚琴？ 倒数_segments/李亚琴？ 倒数_3.wav
+李国珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,64,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/李国珍 倒数_segments/李国珍 倒数_1.wav | dataset/wav/李国珍 倒数_segments/李国珍 倒数_2.wav | dataset/wav/李国珍 倒数_segments/李国珍 倒数_3.wav
+李奶奶附院,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+李妹生,3,句重 | 图描 | 语流,only3,35,句重 | 图描 | 语流,3,,,dataset/wav/李妹生 句重_segments/李妹生 句重_1.wav | dataset/wav/李妹生 句重_segments/李妹生 句重_2.wav | dataset/wav/李妹生 句重_segments/李妹生 句重_3.wav
+李安飞,4,倒数 | 句重 | 图描 | 语流,excellent_data,57,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231206_李安飞 女 倒数_segments/231206_李安飞 女 倒数_1.wav | dataset/wav/231206_李安飞 女 句重_segments/231206_李安飞 女 句重_1.wav | dataset/wav/231206_李安飞 女 句重_segments/231206_李安飞 女 句重_2.wav
+李才健,3,句重 | 图描 | 语流,only3,61,句重 | 图描 | 语流,3,,,dataset/wav/李才健 句重_segments/李才健 句重_1.wav | dataset/wav/李才健 句重_segments/李才健 句重_2.wav | dataset/wav/李才健 句重_segments/李才健 句重_3.wav
+李明娟,0,,,66,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/李明娟 倒数_segments/李明娟 倒数_1.wav | dataset/wav/李明娟 倒数_segments/李明娟 倒数_2.wav | dataset/wav/李明娟 倒数_segments/李明娟 倒数_3.wav
+李松英,4,倒数 | 句重 | 图描 | 语流,excellent_data,50,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/李松英 倒数_segments/李松英 倒数_1.wav | dataset/wav/李松英 倒数_segments/李松英 倒数_2.wav | dataset/wav/李松英 倒数_segments/李松英 倒数_3.wav
+李民,4,倒数 | 句重 | 图描 | 语流,excellent_data,58,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/李民 倒数_segments/李民 倒数_1.wav | dataset/wav/李民 倒数_segments/李民 倒数_2.wav | dataset/wav/李民 倒数_segments/李民 倒数_3.wav
+李珍娥,0,,,48,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231109_李珍娥 女 倒数.wav_segments/231109_李珍娥 女 倒数.wav_1.wav | dataset/wav/231109_李珍娥 女 倒数.wav_segments/231109_李珍娥 女 倒数.wav_2.wav | dataset/wav/231109_李珍娥 女 句重.wav_segments/231109_李珍娥 女 句重.wav_1.wav
+李瑛瑛,4,倒数 | 句重 | 图描 | 语流,excellent_data,95,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/李瑛瑛 倒数_segments/李瑛瑛 倒数_1.wav | dataset/wav/李瑛瑛 倒数_segments/李瑛瑛 倒数_2.wav | dataset/wav/李瑛瑛 倒数_segments/李瑛瑛 倒数_3.wav
+李瑞英,4,倒数 | 句重 | 图描 | 语流,excellent_data,63,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231011 李瑞英 倒数_segments/231011 李瑞英 倒数_1.wav | dataset/wav/231011 李瑞英 倒数_segments/231011 李瑞英 倒数_2.wav | dataset/wav/231011 李瑞英 倒数_segments/231011 李瑞英 倒数_3.wav
+李秀莲,4,倒数 | 句重 | 图描 | 语流,excellent_data,68,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/李秀莲 倒数_segments/李秀莲 倒数_1.wav | dataset/wav/李秀莲 倒数_segments/李秀莲 倒数_2.wav | dataset/wav/李秀莲 倒数_segments/李秀莲 倒数_3.wav
+李美君,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+李芝凤,0,,,52,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231012 李芝凤 倒数_segments/231012 李芝凤 倒数_1.wav | dataset/wav/231012 李芝凤 倒数_segments/231012 李芝凤 倒数_2.wav | dataset/wav/231012 李芝凤 倒数_segments/231012 李芝凤 倒数_3.wav
+李芝萍,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+李霞琼,4,倒数 | 句重 | 图描 | 语流,excellent_data,53,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/李霞琼 倒数_segments/李霞琼 倒数_1.wav | dataset/wav/李霞琼 倒数_segments/李霞琼 倒数_2.wav | dataset/wav/李霞琼 句重_segments/李霞琼 句重_1.wav
+杜从元,4,倒数 | 句重 | 图描 | 语流,excellent_data,43,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/杜从元 倒数_segments/杜从元 倒数_1.wav | dataset/wav/杜从元 倒数_segments/杜从元 倒数_2.wav | dataset/wav/杜从元 倒数_segments/杜从元 倒数_3.wav
+杜慧珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+杨彩芝,4,倒数 | 句重 | 图描 | 语流,excellent_data,17,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231102_杨彩芝 男  65岁 倒数.wav_segments/231102_杨彩芝 男  65岁 倒数.wav_1.wav | dataset/wav/231102_杨彩芝 男  65岁 倒数.wav_segments/231102_杨彩芝 男  65岁 倒数.wav_2.wav | dataset/wav/231102_杨彩芝 男  65岁 倒数.wav_segments/231102_杨彩芝 男  65岁 倒数.wav_3.wav
+杨爱娣,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+杨青,4,倒数 | 句重 | 图描 | 语流,excellent_data,46,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231017 杨青 倒数_segments/231017 杨青 倒数_1.wav | dataset/wav/231017 杨青 倒数_segments/231017 杨青 倒数_2.wav | dataset/wav/231017 杨青 句重_segments/231017 杨青 句重_1.wav
+林光荣,0,,,33,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231013 林光荣 倒数_segments/231013 林光荣 倒数_1.wav | dataset/wav/231013 林光荣 倒数_segments/231013 林光荣 倒数_2.wav | dataset/wav/231013 林光荣 倒数_segments/231013 林光荣 倒数_3.wav
+林君午,4,倒数 | 句重 | 图描 | 语流,excellent_data,23,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231011 林君午 倒数_segments/231011 林君午 倒数_1.wav | dataset/wav/231011 林君午 倒数_segments/231011 林君午 倒数_2.wav | dataset/wav/231011 林君午 句重_segments/231011 林君午 句重_1.wav
+林霞影,4,倒数 | 句重 | 图描 | 语流,excellent_data,73,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/林霞影？倒数_segments/林霞影？倒数_1.wav | dataset/wav/林霞影？倒数_segments/林霞影？倒数_2.wav | dataset/wav/林霞影？倒数_segments/林霞影？倒数_3.wav
+柳金凤,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+柳青,4,倒数 | 句重 | 图描 | 语流,excellent_data,43,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/柳青 倒数_segments/柳青 倒数_1.wav | dataset/wav/柳青 倒数_segments/柳青 倒数_2.wav | dataset/wav/柳青 倒数_segments/柳青 倒数_3.wav
+柴常明,0,,,34,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231127_柴常明 男  句重_segments/231127_柴常明 男  句重_1.wav | dataset/wav/231127_柴常明 男  句重_segments/231127_柴常明 男  句重_2.wav | dataset/wav/231127_柴常明 男  句重_segments/231127_柴常明 男  句重_3.wav
+柴常熊,4,倒数 | 句重 | 图描 | 语流,excellent_data,69,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231129_柴常熊 男 倒数_segments/231129_柴常熊 男 倒数_1.wav | dataset/wav/231129_柴常熊 男 倒数_segments/231129_柴常熊 男 倒数_2.wav | dataset/wav/231129_柴常熊 男 倒数_segments/231129_柴常熊 男 倒数_3.wav
+柴常行,3,倒数 | 图描 | 语流,only3,0,,0,倒数 | 图描 | 语流,,
+柴路珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,67,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_柴路珍 女 倒数_segments/231127_柴路珍 女 倒数_1.wav | dataset/wav/231127_柴路珍 女 倒数_segments/231127_柴路珍 女 倒数_2.wav | dataset/wav/231127_柴路珍 女 倒数_segments/231127_柴路珍 女 倒数_3.wav
+欧友鹅,0,,,59,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_欧友鹅 女  倒数.wav_segments/231115_欧友鹅 女  倒数.wav_1.wav | dataset/wav/231115_欧友鹅 女  倒数.wav_segments/231115_欧友鹅 女  倒数.wav_2.wav | dataset/wav/231115_欧友鹅 女  倒数.wav_segments/231115_欧友鹅 女  倒数.wav_3.wav
+欧海云,4,倒数 | 句重 | 图描 | 语流,excellent_data,37,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/欧海云 倒数_segments/欧海云 倒数_1.wav | dataset/wav/欧海云 倒数_segments/欧海云 倒数_2.wav | dataset/wav/欧海云 倒数_segments/欧海云 倒数_3.wav
+武亚薪,0,,,46,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/武亚薪 倒数_segments/武亚薪 倒数_1.wav | dataset/wav/武亚薪 倒数_segments/武亚薪 倒数_2.wav | dataset/wav/武亚薪 倒数_segments/武亚薪 倒数_3.wav
+段任强,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+毛素蓉,0,,,50,句重 | 图描 | 语流,3,,句重 | 图描 | 语流,dataset/wav/231116_毛素蓉  女 句重_segments/231116_毛素蓉  女 句重_1.wav | dataset/wav/231116_毛素蓉  女 句重_segments/231116_毛素蓉  女 句重_2.wav | dataset/wav/231116_毛素蓉  女 句重_segments/231116_毛素蓉  女 句重_3.wav
+江哉明,4,倒数 | 句重 | 图描 | 语流,excellent_data,55,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231211_江哉明 男 倒数_segments/231211_江哉明 男 倒数_1.wav | dataset/wav/231211_江哉明 男 倒数_segments/231211_江哉明 男 倒数_2.wav | dataset/wav/231211_江哉明 男 倒数_segments/231211_江哉明 男 倒数_3.wav
+江彩萍,4,倒数 | 句重 | 图描 | 语流,excellent_data,48,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_江彩萍 女 倒数_segments/231213_江彩萍 女 倒数_1.wav | dataset/wav/231213_江彩萍 女 句重_segments/231213_江彩萍 女 句重_1.wav | dataset/wav/231213_江彩萍 女 句重_segments/231213_江彩萍 女 句重_2.wav
+江映春,2,倒数 | 句重,only2,10,图描,1,倒数 | 句重,图描,dataset/wav/231025 江映春 图描_segments/231025 江映春 图描_15.wav | dataset/wav/231025 江映春 图描_segments/231025 江映春 图描_16.wav | dataset/wav/231025 江映春 图描_segments/231025 江映春 图描_17.wav
+江永年,3,句重 | 图描 | 语流,only3,27,句重 | 图描 | 语流,3,,,dataset/wav/江永年 句重_segments/江永年 句重_1.wav | dataset/wav/江永年 句重_segments/江永年 句重_2.wav | dataset/wav/江永年 句重_segments/江永年 句重_3.wav
+江玉凤,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+汤爱华,0,,,73,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/汤爱华 倒数_segments/汤爱华 倒数_1.wav | dataset/wav/汤爱华 句重_segments/汤爱华 句重_1.wav | dataset/wav/汤爱华 句重_segments/汤爱华 句重_2.wav
+汪美珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,42,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/汪美珍 倒数_segments/汪美珍 倒数_1.wav | dataset/wav/汪美珍 倒数_segments/汪美珍 倒数_2.wav | dataset/wav/汪美珍 句重_segments/汪美珍 句重_1.wav
+汪赛清,0,,,56,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/汪赛清 倒数_segments/汪赛清 倒数_1.wav | dataset/wav/汪赛清 倒数_segments/汪赛清 倒数_2.wav | dataset/wav/汪赛清 倒数_segments/汪赛清 倒数_3.wav
+沈先娟,4,倒数 | 句重 | 图描 | 语流,excellent_data,51,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/沈先娟 倒数_segments/沈先娟 倒数_1.wav | dataset/wav/沈先娟 倒数_segments/沈先娟 倒数_2.wav | dataset/wav/沈先娟 倒数_segments/沈先娟 倒数_3.wav
+沈利华,0,,,65,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/沈利华 倒数_segments/沈利华 倒数_1.wav | dataset/wav/沈利华 倒数_segments/沈利华 倒数_2.wav | dataset/wav/沈利华 倒数_segments/沈利华 倒数_3.wav
+沈定国,4,倒数 | 句重 | 图描 | 语流,excellent_data,42,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/沈定国  倒数_segments/沈定国  倒数_1.wav | dataset/wav/沈定国  倒数_segments/沈定国  倒数_2.wav | dataset/wav/沈定国  倒数_segments/沈定国  倒数_3.wav
+沈艳君,0,,,62,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/沈艳君  倒数_segments/沈艳君  倒数_1.wav | dataset/wav/沈艳君  倒数_segments/沈艳君  倒数_2.wav | dataset/wav/沈艳君  句重_segments/沈艳君  句重_1.wav
+沈金香,2,句重 | 语流,only2,0,,0,句重 | 语流,,
+洪翠霞,4,倒数 | 句重 | 图描 | 语流,excellent_data,57,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/洪翠霞 倒数_segments/洪翠霞 倒数_1.wav | dataset/wav/洪翠霞 倒数_segments/洪翠霞 倒数_2.wav | dataset/wav/洪翠霞 倒数_segments/洪翠霞 倒数_3.wav
+潘孟春,4,倒数 | 句重 | 图描 | 语流,excellent_data,59,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/潘孟春 倒数_segments/潘孟春 倒数_1.wav | dataset/wav/潘孟春 倒数_segments/潘孟春 倒数_2.wav | dataset/wav/潘孟春 倒数_segments/潘孟春 倒数_3.wav
+熊正清,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+牛清焕,4,倒数 | 句重 | 图描 | 语流,excellent_data,82,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/牛清焕 倒数_segments/牛清焕 倒数_1.wav | dataset/wav/牛清焕 倒数_segments/牛清焕 倒数_2.wav | dataset/wav/牛清焕 倒数_segments/牛清焕 倒数_3.wav
+牟必容,4,倒数 | 句重 | 图描 | 语流,excellent_data,62,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_牟必容  女 图描_segments/231127_牟必容  女 图描_1.wav | dataset/wav/231127_牟必容  女 图描_segments/231127_牟必容  女 图描_2.wav | dataset/wav/231127_牟必容  女 图描_segments/231127_牟必容  女 图描_3.wav
+王丽璇,4,倒数 | 句重 | 图描 | 语流,excellent_data,88,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_王丽璇 女 倒数_segments/231213_王丽璇 女 倒数_1.wav | dataset/wav/231213_王丽璇 女 倒数_segments/231213_王丽璇 女 倒数_2.wav | dataset/wav/231213_王丽璇 女 倒数_segments/231213_王丽璇 女 倒数_3.wav
+王仁昌,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+王伟国,0,,,62,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231116_王伟国 男  句重_segments/231116_王伟国 男  句重_1.wav | dataset/wav/231116_王伟国 男  句重_segments/231116_王伟国 男  句重_2.wav | dataset/wav/231116_王伟国 男  句重_segments/231116_王伟国 男  句重_3.wav
+王佐泉,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+王兰花,4,倒数 | 句重 | 图描 | 语流,excellent_data,41,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/王兰花 倒数_segments/王兰花 倒数_1.wav | dataset/wav/王兰花 倒数_segments/王兰花 倒数_2.wav | dataset/wav/王兰花 倒数_segments/王兰花 倒数_3.wav
+王发江,4,倒数 | 句重 | 图描 | 语流,excellent_data,5,语流,1,倒数 | 句重 | 图描,,dataset/wav/231102_王发江 男 60岁 语流.wav_segments/231102_王发江 男 60岁 语流.wav_1.wav | dataset/wav/231102_王发江 男 60岁 语流.wav_segments/231102_王发江 男 60岁 语流.wav_2.wav | dataset/wav/231102_王发江 男 60岁 语流.wav_segments/231102_王发江 男 60岁 语流.wav_3.wav
+王善豪,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+王学花,4,倒数 | 句重 | 图描 | 语流,excellent_data,51,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/王学花 倒数_segments/王学花 倒数_1.wav | dataset/wav/王学花 倒数_segments/王学花 倒数_2.wav | dataset/wav/王学花 句重_segments/王学花 句重_1.wav
+王宪华,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+王小花,0,,,94,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231211_王小花 女  倒数_segments/231211_王小花 女  倒数_1.wav | dataset/wav/231211_王小花 女  语流_segments/231211_王小花 女  语流_1.wav | dataset/wav/231211_王小花 女  语流_segments/231211_王小花 女  语流_2.wav
+王惠珍,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+王成秀,0,,,57,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/王成秀 倒数_segments/王成秀 倒数_1.wav | dataset/wav/王成秀 倒数_segments/王成秀 倒数_2.wav | dataset/wav/王成秀 倒数_segments/王成秀 倒数_3.wav
+王春英,4,倒数 | 句重 | 图描 | 语流,excellent_data,40,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231206_王春英 女   语流_segments/231206_王春英 女   语流_1.wav | dataset/wav/231206_王春英 女   语流_segments/231206_王春英 女   语流_2.wav | dataset/wav/231206_王春英 女   语流_segments/231206_王春英 女   语流_3.wav
+王春香,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+王朝云,3,倒数 | 图描 | 语流,only3,0,,0,倒数 | 图描 | 语流,,
+王来芬,0,,,14,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231017 王来芬 倒数_segments/231017 王来芬 倒数_1.wav | dataset/wav/231017 王来芬 倒数_segments/231017 王来芬 倒数_2.wav | dataset/wav/231017 王来芬 倒数_segments/231017 王来芬 倒数_3.wav
+王桂英,4,倒数 | 句重 | 图描 | 语流,excellent_data,30,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/王桂英 倒数_segments/王桂英 倒数_1.wav | dataset/wav/王桂英 倒数_segments/王桂英 倒数_2.wav | dataset/wav/王桂英 倒数_segments/王桂英 倒数_3.wav
+王爱宝,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+王磊,4,倒数 | 句重 | 图描 | 语流,excellent_data,78,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/王磊 倒数_segments/王磊 倒数_1.wav | dataset/wav/王磊 倒数_segments/王磊 倒数_2.wav | dataset/wav/王磊 倒数_segments/王磊 倒数_3.wav
+王秀云,4,倒数 | 句重 | 图描 | 语流,excellent_data,114,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231129_王秀云 女 倒数_segments/231129_王秀云 女 倒数_1.wav | dataset/wav/231129_王秀云 女 倒数_segments/231129_王秀云 女 倒数_2.wav | dataset/wav/231129_王秀云 女 倒数_segments/231129_王秀云 女 倒数_3.wav
+王秀娣,0,,,141,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231127_王秀娣 女 倒数_segments/231127_王秀娣 女 倒数_1.wav | dataset/wav/231127_王秀娣 女 倒数_segments/231127_王秀娣 女 倒数_2.wav | dataset/wav/231127_王秀娣 女 倒数_segments/231127_王秀娣 女 倒数_3.wav
+王秀玉,0,,,64,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_王秀玉 女 倒数.wav_segments/231115_王秀玉 女 倒数.wav_1.wav | dataset/wav/231115_王秀玉 女 倒数.wav_segments/231115_王秀玉 女 倒数.wav_2.wav | dataset/wav/231115_王秀玉 女 倒数.wav_segments/231115_王秀玉 女 倒数.wav_3.wav
+王科,0,,,70,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231116_王科 男 倒数_segments/231116_王科 男 倒数_1.wav | dataset/wav/231116_王科 男 倒数_segments/231116_王科 男 倒数_2.wav | dataset/wav/231116_王科 男 倒数_segments/231116_王科 男 倒数_3.wav
+王红花,4,倒数 | 句重 | 图描 | 语流,excellent_data,49,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/王红花 倒数_segments/王红花 倒数_1.wav | dataset/wav/王红花 倒数_segments/王红花 倒数_2.wav | dataset/wav/王红花 句重_segments/王红花 句重_1.wav
+王维祥,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+王翠香,4,倒数 | 句重 | 图描 | 语流,excellent_data,71,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231206_王翠香 女  语流_segments/231206_王翠香 女  语流_1.wav | dataset/wav/231206_王翠香 女  语流_segments/231206_王翠香 女  语流_2.wav | dataset/wav/231206_王翠香 女  语流_segments/231206_王翠香 女  语流_3.wav
+王苏英,4,倒数 | 句重 | 图描 | 语流,excellent_data,63,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/王苏英 倒数_segments/王苏英 倒数_1.wav | dataset/wav/王苏英 倒数_segments/王苏英 倒数_2.wav | dataset/wav/王苏英 倒数_segments/王苏英 倒数_3.wav
+王贵举,4,倒数 | 句重 | 图描 | 语流,excellent_data,39,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231102_王贵举 男 96岁 倒数.wav_segments/231102_王贵举 男 96岁 倒数.wav_1.wav | dataset/wav/231102_王贵举 男 96岁 句重.wav_segments/231102_王贵举 男 96岁 句重.wav_3.wav | dataset/wav/231102_王贵举 男 96岁 句重.wav_segments/231102_王贵举 男 96岁 句重.wav_4.wav
+王追娣,0,,,128,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231109_王追娣 女 倒数.wav_segments/231109_王追娣 女 倒数.wav_1.wav | dataset/wav/231109_王追娣 女 倒数.wav_segments/231109_王追娣 女 倒数.wav_2.wav | dataset/wav/231109_王追娣 女 倒数.wav_segments/231109_王追娣 女 倒数.wav_3.wav
+王阿毛,0,,,68,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231109_王阿毛 男  句重.wav_segments/231109_王阿毛 男  句重.wav_1.wav | dataset/wav/231109_王阿毛 男  句重.wav_segments/231109_王阿毛 男  句重.wav_2.wav | dataset/wav/231109_王阿毛 男  句重.wav_segments/231109_王阿毛 男  句重.wav_3.wav
+王雪芬,0,,,26,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231017 王雪芬 倒数_segments/231017 王雪芬 倒数_1.wav | dataset/wav/231017 王雪芬 倒数_segments/231017 王雪芬 倒数_2.wav | dataset/wav/231017 王雪芬 倒数_segments/231017 王雪芬 倒数_3.wav
+皮月兰,4,倒数 | 句重 | 图描 | 语流,excellent_data,134,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/皮月兰 倒数_segments/皮月兰 倒数_1.wav | dataset/wav/皮月兰 倒数_segments/皮月兰 倒数_2.wav | dataset/wav/皮月兰 倒数_segments/皮月兰 倒数_3.wav
+盛永乐,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+石彦霞,3,句重 | 图描 | 语流,only3,50,句重 | 图描 | 语流,3,,,dataset/wav/石彦霞 句重_segments/石彦霞 句重_1.wav | dataset/wav/石彦霞 句重_segments/石彦霞 句重_2.wav | dataset/wav/石彦霞 句重_segments/石彦霞 句重_3.wav
+祝凤花,0,,,47,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231127_祝凤花 女 倒数_segments/231127_祝凤花 女 倒数_1.wav | dataset/wav/231127_祝凤花 女 倒数_segments/231127_祝凤花 女 倒数_2.wav | dataset/wav/231127_祝凤花 女 倒数_segments/231127_祝凤花 女 倒数_3.wav
+秦唯一,0,,,43,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/秦唯一 倒数_segments/秦唯一 倒数_1.wav | dataset/wav/秦唯一 倒数_segments/秦唯一 倒数_2.wav | dataset/wav/秦唯一 句重_segments/秦唯一 句重_1.wav
+章,4,倒数 | 句重 | 图描 | 语流,excellent_data,22,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231012 章 倒数_segments/231012 章 倒数_1.wav | dataset/wav/231012 章 倒数_segments/231012 章 倒数_2.wav | dataset/wav/231012 章 倒数_segments/231012 章 倒数_3.wav
+章英,0,,,59,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/章英  倒数_segments/章英  倒数_1.wav | dataset/wav/章英  倒数_segments/章英  倒数_2.wav | dataset/wav/章英  倒数_segments/章英  倒数_3.wav
+章菊珍,0,,,57,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/章菊珍 倒数_segments/章菊珍 倒数_1.wav | dataset/wav/章菊珍 倒数_segments/章菊珍 倒数_2.wav | dataset/wav/章菊珍 倒数_segments/章菊珍 倒数_3.wav
+红根娣,4,倒数 | 句重 | 图描 | 语流,excellent_data,53,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/红根娣 倒数_segments/红根娣 倒数_1.wav | dataset/wav/红根娣 倒数_segments/红根娣 倒数_2.wav | dataset/wav/红根娣 倒数_segments/红根娣 倒数_3.wav
+红衣服,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+罗万琼,4,倒数 | 句重 | 图描 | 语流,excellent_data,41,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_罗万琼 女 倒数_segments/231127_罗万琼 女 倒数_1.wav | dataset/wav/231127_罗万琼 女 倒数_segments/231127_罗万琼 女 倒数_2.wav | dataset/wav/231127_罗万琼 女 倒数_segments/231127_罗万琼 女 倒数_3.wav
+罗志英,2,图描 | 语流,only2,15,图描 | 语流,2,,,dataset/wav/罗志英 图描_segments/罗志英 图描_1.wav | dataset/wav/罗志英 图描_segments/罗志英 图描_2.wav | dataset/wav/罗志英 图描_segments/罗志英 图描_3.wav
+肖研州,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+胡,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+胡世彦,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+胡学元,2,句重 | 语流,only2,0,,0,句重 | 语流,,
+胡庆亮,0,,,49,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/胡庆亮 倒数_segments/胡庆亮 倒数_1.wav | dataset/wav/胡庆亮 句重_segments/胡庆亮 句重_1.wav | dataset/wav/胡庆亮 句重_segments/胡庆亮 句重_2.wav
+胡杏娥,4,倒数 | 句重 | 图描 | 语流,excellent_data,17,句重 | 图描 | 语流,3,倒数,,dataset/wav/231211_胡杏娥 女 句重_segments/231211_胡杏娥 女 句重_1.wav | dataset/wav/231211_胡杏娥 女 句重_segments/231211_胡杏娥 女 句重_2.wav | dataset/wav/231211_胡杏娥 女 句重_segments/231211_胡杏娥 女 句重_3.wav
+胡爱兰,4,倒数 | 句重 | 图描 | 语流,excellent_data,73,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/胡爱兰 倒数_segments/胡爱兰 倒数_1.wav | dataset/wav/胡爱兰 倒数_segments/胡爱兰 倒数_2.wav | dataset/wav/胡爱兰 倒数_segments/胡爱兰 倒数_3.wav
+胡福高,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+胡红娣,4,倒数 | 句重 | 图描 | 语流,excellent_data,51,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/胡红娣 倒数_segments/胡红娣 倒数_1.wav | dataset/wav/胡红娣 倒数_segments/胡红娣 倒数_2.wav | dataset/wav/胡红娣 句重_segments/胡红娣 句重_1.wav
+胡红花,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+胡组秀,4,倒数 | 句重 | 图描 | 语流,excellent_data,78,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/胡组秀 倒数_segments/胡组秀 倒数_1.wav | dataset/wav/胡组秀 倒数_segments/胡组秀 倒数_2.wav | dataset/wav/胡组秀 倒数_segments/胡组秀 倒数_3.wav
+胡腊梅,0,,,85,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/胡腊梅 倒数_segments/胡腊梅 倒数_1.wav | dataset/wav/胡腊梅 倒数_segments/胡腊梅 倒数_2.wav | dataset/wav/胡腊梅 倒数_segments/胡腊梅 倒数_3.wav
+胡运连,0,,,73,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231014 胡运连 倒数_segments/231014 胡运连 倒数_1.wav | dataset/wav/231014 胡运连 倒数_segments/231014 胡运连 倒数_2.wav | dataset/wav/231014 胡运连 倒数_segments/231014 胡运连 倒数_3.wav
+胡雨芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,86,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231206_胡雨芬 女 倒数_segments/231206_胡雨芬 女 倒数_1.wav | dataset/wav/231206_胡雨芬 女 倒数_segments/231206_胡雨芬 女 倒数_2.wav | dataset/wav/231206_胡雨芬 女 倒数_segments/231206_胡雨芬 女 倒数_3.wav
+苏桂芳,0,,,25,倒数 | 句重 | 图描,3,,倒数 | 句重 | 图描,dataset/wav/231017 苏桂芳 倒数_segments/231017 苏桂芳 倒数_1.wav | dataset/wav/231017 苏桂芳 倒数_segments/231017 苏桂芳 倒数_2.wav | dataset/wav/231017 苏桂芳 倒数_segments/231017 苏桂芳 倒数_3.wav
+苏梅,4,倒数 | 句重 | 图描 | 语流,excellent_data,44,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/苏梅 倒数_segments/苏梅 倒数_1.wav | dataset/wav/苏梅 倒数_segments/苏梅 倒数_2.wav | dataset/wav/苏梅 倒数_segments/苏梅 倒数_3.wav
+范利平,4,倒数 | 句重 | 图描 | 语流,excellent_data,72,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231014 范利平 倒数_segments/231014 范利平 倒数_1.wav | dataset/wav/231014 范利平 句重_segments/231014 范利平 句重_1.wav | dataset/wav/231014 范利平 句重_segments/231014 范利平 句重_2.wav
+葛建波,0,,,37,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/葛建波 倒数_segments/葛建波 倒数_1.wav | dataset/wav/葛建波 倒数_segments/葛建波 倒数_2.wav | dataset/wav/葛建波 倒数_segments/葛建波 倒数_3.wav
+葛春娥,0,,,125,倒数 | 句重 | 语流,3,,倒数 | 句重 | 语流,dataset/wav/231109_葛春娥 女 倒数.wav_segments/231109_葛春娥 女 倒数.wav_1.wav | dataset/wav/231109_葛春娥 女 倒数.wav_segments/231109_葛春娥 女 倒数.wav_2.wav | dataset/wav/231109_葛春娥 女 倒数.wav_segments/231109_葛春娥 女 倒数.wav_3.wav
+董华娟,4,倒数 | 句重 | 图描 | 语流,excellent_data,94,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/董华娟 倒数_segments/董华娟 倒数_1.wav | dataset/wav/董华娟 句重_segments/董华娟 句重_1.wav | dataset/wav/董华娟 句重_segments/董华娟 句重_2.wav
+董柄辉,3,句重 | 图描 | 语流,only3,29,句重 | 图描 | 语流,3,,,dataset/wav/董柄辉 句重_segments/董柄辉 句重_1.wav | dataset/wav/董柄辉 句重_segments/董柄辉 句重_2.wav | dataset/wav/董柄辉 句重_segments/董柄辉 句重_3.wav
+董秀英,3,倒数 | 图描 | 语流,only3,59,倒数 | 图描 | 语流,3,,,dataset/wav/231012 董秀英 倒数_segments/231012 董秀英 倒数_1.wav | dataset/wav/231012 董秀英 倒数_segments/231012 董秀英 倒数_2.wav | dataset/wav/231012 董秀英 倒数_segments/231012 董秀英 倒数_3.wav
+董静丽,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+蒋海通,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+薛仁金,0,,,58,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_薛仁金 男 倒数_segments/231115_薛仁金 男 倒数_1.wav | dataset/wav/231115_薛仁金 男 倒数_segments/231115_薛仁金 男 倒数_2.wav | dataset/wav/231115_薛仁金 男 倒数_segments/231115_薛仁金 男 倒数_3.wav
+薛彦兰,4,倒数 | 句重 | 图描 | 语流,excellent_data,34,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231013 薛彦兰 句重_segments/231013 薛彦兰 句重_1.wav | dataset/wav/231013 薛彦兰 句重_segments/231013 薛彦兰 句重_2.wav | dataset/wav/231013 薛彦兰 句重_segments/231013 薛彦兰 句重_3.wav
+薛惠丽,3,句重 | 图描 | 语流,only3,0,,0,句重 | 图描 | 语流,,
+袁书杰,0,,,75,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/袁书杰 倒数_segments/袁书杰 倒数_1.wav | dataset/wav/袁书杰 倒数_segments/袁书杰 倒数_2.wav | dataset/wav/袁书杰 倒数_segments/袁书杰 倒数_3.wav
+袁桂琴,4,倒数 | 句重 | 图描 | 语流,excellent_data,57,倒数 | 句重 | 图描 | 语流,5,,,dataset/wav/231011 袁桂琴 中度 句重_segments/231011 袁桂琴 中度 句重_1.wav | dataset/wav/231011 袁桂琴 中度 句重_segments/231011 袁桂琴 中度 句重_2.wav | dataset/wav/231011 袁桂琴 中度 句重_segments/231011 袁桂琴 中度 句重_3.wav
+袁瑞英,4,倒数 | 句重 | 图描 | 语流,excellent_data,68,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231014 袁瑞英 倒数_segments/231014 袁瑞英 倒数_1.wav | dataset/wav/231014 袁瑞英 倒数_segments/231014 袁瑞英 倒数_2.wav | dataset/wav/231014 袁瑞英 倒数_segments/231014 袁瑞英 倒数_3.wav
+裘岳永,0,,,37,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/裘岳永 倒数_segments/裘岳永 倒数_1.wav | dataset/wav/裘岳永 倒数_segments/裘岳永 倒数_2.wav | dataset/wav/裘岳永 倒数_segments/裘岳永 倒数_3.wav
+裘银芬,2,句重 | 语流,only2,0,,0,句重 | 语流,,
+许小金,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+许龙根,4,倒数 | 句重 | 图描 | 语流,excellent_data,89,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231115_许龙根 男  倒数.wav_segments/231115_许龙根 男  倒数.wav_1.wav | dataset/wav/231115_许龙根 男  倒数.wav_segments/231115_许龙根 男  倒数.wav_2.wav | dataset/wav/231115_许龙根 男  倒数.wav_segments/231115_许龙根 男  倒数.wav_3.wav
+谢丽丽,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+谢国华,0,,,61,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_谢国华 男 倒数.wav_segments/231115_谢国华 男 倒数.wav_1.wav | dataset/wav/231115_谢国华 男 倒数.wav_segments/231115_谢国华 男 倒数.wav_2.wav | dataset/wav/231115_谢国华 男 倒数.wav_segments/231115_谢国华 男 倒数.wav_3.wav
+谢春仙,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+贺文青,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+赵亚珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,84,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231115_赵亚珍 女 倒数_segments/231115_赵亚珍 女 倒数_1.wav | dataset/wav/231115_赵亚珍 女 倒数_segments/231115_赵亚珍 女 倒数_2.wav | dataset/wav/231115_赵亚珍 女 倒数_segments/231115_赵亚珍 女 倒数_3.wav
+赵亚飞,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+赵关林,4,倒数 | 句重 | 图描 | 语流,excellent_data,59,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231012 赵关林 倒数_segments/231012 赵关林 倒数_1.wav | dataset/wav/231012 赵关林 倒数_segments/231012 赵关林 倒数_2.wav | dataset/wav/231012 赵关林 倒数_segments/231012 赵关林 倒数_5.wav
+赵姣宝,3,句重 | 图描 | 语流,only3,44,句重 | 图描 | 语流,3,,,dataset/wav/赵姣宝 句重_segments/赵姣宝 句重_1.wav | dataset/wav/赵姣宝 句重_segments/赵姣宝 句重_2.wav | dataset/wav/赵姣宝 句重_segments/赵姣宝 句重_3.wav
+赵水晶,4,倒数 | 句重 | 图描 | 语流,excellent_data,41,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/赵水晶 倒数_segments/赵水晶 倒数_1.wav | dataset/wav/赵水晶 倒数_segments/赵水晶 倒数_2.wav | dataset/wav/赵水晶 倒数_segments/赵水晶 倒数_3.wav
+赵爱华,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+赵福珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+赵菊芬,2,图描 | 语流,only2,36,图描 | 语流,2,,,dataset/wav/赵菊芬 图描_segments/赵菊芬 图描_1.wav | dataset/wav/赵菊芬 图描_segments/赵菊芬 图描_2.wav | dataset/wav/赵菊芬 图描_segments/赵菊芬 图描_3.wav
+赵迎奋,0,,,70,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_赵迎奋 女 倒数_segments/231115_赵迎奋 女 倒数_1.wav | dataset/wav/231115_赵迎奋 女 句重_segments/231115_赵迎奋 女 句重_1.wav | dataset/wav/231115_赵迎奋 女 句重_segments/231115_赵迎奋 女 句重_2.wav
+邢谢虎,0,,,60,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/邢谢虎 倒数_segments/邢谢虎 倒数_1.wav | dataset/wav/邢谢虎 倒数_segments/邢谢虎 倒数_2.wav | dataset/wav/邢谢虎 句重_segments/邢谢虎 句重_1.wav
+邬春霞,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+邵协龙,4,倒数 | 句重 | 图描 | 语流,excellent_data,41,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231107_邵协龙 男 倒数.wav_segments/231107_邵协龙 男 倒数.wav_1.wav | dataset/wav/231107_邵协龙 男 倒数.wav_segments/231107_邵协龙 男 倒数.wav_2.wav | dataset/wav/231107_邵协龙 男 句重.wav_segments/231107_邵协龙 男 句重.wav_1.wav
+邵荷女,0,,,71,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/邵荷女 倒数_segments/邵荷女 倒数_1.wav | dataset/wav/邵荷女 倒数_segments/邵荷女 倒数_2.wav | dataset/wav/邵荷女 倒数_segments/邵荷女 倒数_3.wav
+郑亚芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,93,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_郑亚芬 女 倒数_segments/231213_郑亚芬 女 倒数_1.wav | dataset/wav/231213_郑亚芬 女 倒数_segments/231213_郑亚芬 女 倒数_2.wav | dataset/wav/231213_郑亚芬 女 倒数_segments/231213_郑亚芬 女 倒数_3.wav
+郑幼芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+郑迪美,4,倒数 | 句重 | 图描 | 语流,excellent_data,43,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/郑迪美 倒数_segments/郑迪美 倒数_1.wav | dataset/wav/郑迪美 倒数_segments/郑迪美 倒数_2.wav | dataset/wav/郑迪美 倒数_segments/郑迪美 倒数_3.wav
+郑阿姨,4,倒数 | 句重 | 图描 | 语流,excellent_data,49,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231012 郑阿姨 倒数_segments/231012 郑阿姨 倒数_1.wav | dataset/wav/231012 郑阿姨 倒数_segments/231012 郑阿姨 倒数_2.wav | dataset/wav/231012 郑阿姨 句重_segments/231012 郑阿姨 句重_1.wav
+郭世才,3,倒数 | 句重 | 语流,only3,10,倒数 | 句重 | 语流,3,,,dataset/wav/郭世才 倒数_segments/郭世才 倒数_1.wav | dataset/wav/郭世才 倒数_segments/郭世才 倒数_2.wav | dataset/wav/郭世才 倒数_segments/郭世才 倒数_3.wav
+郭义荣,0,,,87,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/郭义荣 倒数_segments/郭义荣 倒数_1.wav | dataset/wav/郭义荣 倒数_segments/郭义荣 倒数_2.wav | dataset/wav/郭义荣 倒数_segments/郭义荣 倒数_3.wav
+郭和英女,0,,,92,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231116_郭和英女 倒数_segments/231116_郭和英女 倒数_1.wav | dataset/wav/231116_郭和英女 倒数_segments/231116_郭和英女 倒数_2.wav | dataset/wav/231116_郭和英女 倒数_segments/231116_郭和英女 倒数_3.wav
+郭小凤,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+金卷芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,58,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/金卷芬 倒数_segments/金卷芬 倒数_1.wav | dataset/wav/金卷芬 倒数_segments/金卷芬 倒数_2.wav | dataset/wav/金卷芬 倒数_segments/金卷芬 倒数_3.wav
+金圣于,3,倒数 | 图描 | 语流,only3,0,,0,倒数 | 图描 | 语流,,
+金圣君,0,,,36,倒数 | 句重 | 图描 | 语流,5,,倒数 | 句重 | 图描 | 语流,dataset/wav/231014 金圣君 倒数_segments/231014 金圣君 倒数_2.wav | dataset/wav/231014 金圣君 句重_segments/231014 金圣君 句重_1.wav | dataset/wav/231014 金圣君 句重_segments/231014 金圣君 句重_2.wav
+金小平,4,倒数 | 句重 | 图描 | 语流,excellent_data,38,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/金小平 倒数_segments/金小平 倒数_1.wav | dataset/wav/金小平 倒数_segments/金小平 倒数_2.wav | dataset/wav/金小平 倒数_segments/金小平 倒数_3.wav
+金献英,4,倒数 | 句重 | 图描 | 语流,excellent_data,47,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/金献英 倒数_segments/金献英 倒数_1.wav | dataset/wav/金献英 倒数_segments/金献英 倒数_2.wav | dataset/wav/金献英 倒数_segments/金献英 倒数_3.wav
+金翠英,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+金雪芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+钟利琴,3,句重 | 图描 | 语流,only3,59,句重 | 图描 | 语流,3,,,dataset/wav/241228_钟利琴 句重.m4a_segments/241228_钟利琴 句重.m4a_1.wav | dataset/wav/241228_钟利琴 句重.m4a_segments/241228_钟利琴 句重.m4a_2.wav | dataset/wav/241228_钟利琴 句重.m4a_segments/241228_钟利琴 句重.m4a_3.wav
+钟杏仙,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+钟梅良,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+钱枫,4,倒数 | 句重 | 图描 | 语流,excellent_data,40,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/钱枫 倒数_segments/钱枫 倒数_1.wav | dataset/wav/钱枫 倒数_segments/钱枫 倒数_2.wav | dataset/wav/钱枫 倒数_segments/钱枫 倒数_3.wav
+钱红芳,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+闻满菊,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+陆爱卿,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+陈佩娟,4,倒数 | 句重 | 图描 | 语流,excellent_data,43,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈佩娟 倒数_segments/陈佩娟 倒数_1.wav | dataset/wav/陈佩娟 倒数_segments/陈佩娟 倒数_2.wav | dataset/wav/陈佩娟 倒数_segments/陈佩娟 倒数_3.wav
+陈信花,4,倒数 | 句重 | 图描 | 语流,excellent_data,69,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈信花 倒数_segments/陈信花 倒数_1.wav | dataset/wav/陈信花 倒数_segments/陈信花 倒数_2.wav | dataset/wav/陈信花 倒数_segments/陈信花 倒数_3.wav
+陈华来,4,倒数 | 句重 | 图描 | 语流,excellent_data,35,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈华来 倒数_segments/陈华来 倒数_1.wav | dataset/wav/陈华来 倒数_segments/陈华来 倒数_2.wav | dataset/wav/陈华来 倒数_segments/陈华来 倒数_3.wav
+陈印山,3,句重 | 图描 | 语流,only3,64,句重 | 图描 | 语流,3,,,dataset/wav/陈印山 句重_segments/陈印山 句重_1.wav | dataset/wav/陈印山 句重_segments/陈印山 句重_2.wav | dataset/wav/陈印山 句重_segments/陈印山 句重_3.wav
+陈启润,4,倒数 | 句重 | 图描 | 语流,excellent_data,62,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_陈启润 女 倒数_segments/231127_陈启润 女 倒数_1.wav | dataset/wav/231127_陈启润 女 倒数_segments/231127_陈启润 女 倒数_2.wav | dataset/wav/231127_陈启润 女 倒数_segments/231127_陈启润 女 倒数_3.wav
+陈国芬,4,倒数 | 句重 | 图描 | 语流,excellent_data,51,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈国芬  倒数_segments/陈国芬  倒数_1.wav | dataset/wav/陈国芬  倒数_segments/陈国芬  倒数_2.wav | dataset/wav/陈国芬  倒数_segments/陈国芬  倒数_3.wav
+陈国路,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+陈孝珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+陈家华,4,倒数 | 句重 | 图描 | 语流,excellent_data,75,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈家华 倒数_segments/陈家华 倒数_1.wav | dataset/wav/陈家华 倒数_segments/陈家华 倒数_2.wav | dataset/wav/陈家华 倒数_segments/陈家华 倒数_3.wav
+陈岳军,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+陈平,0,,,41,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/陈平 倒数_segments/陈平 倒数_1.wav | dataset/wav/陈平 倒数_segments/陈平 倒数_2.wav | dataset/wav/陈平 倒数_segments/陈平 倒数_3.wav
+陈幼玉,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+陈春芳,0,,,57,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231204_陈春芳 女 倒数_segments/231204_陈春芳 女 倒数_1.wav | dataset/wav/231204_陈春芳 女 倒数_segments/231204_陈春芳 女 倒数_2.wav | dataset/wav/231204_陈春芳 女 倒数_segments/231204_陈春芳 女 倒数_3.wav
+陈有荣,3,句重 | 图描 | 语流,only3,0,,0,句重 | 图描 | 语流,,
+陈林仙,4,倒数 | 句重 | 图描 | 语流,excellent_data,66,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈林仙 句重_segments/陈林仙 句重_1.wav | dataset/wav/陈林仙 句重_segments/陈林仙 句重_2.wav | dataset/wav/陈林仙 句重_segments/陈林仙 句重_3.wav
+陈林珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,59,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈林珍 倒数_segments/陈林珍 倒数_1.wav | dataset/wav/陈林珍 倒数_segments/陈林珍 倒数_2.wav | dataset/wav/陈林珍 倒数_segments/陈林珍 倒数_3.wav
+陈爱素,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+陈玲清,3,倒数 | 图描 | 语流,only3,0,,0,倒数 | 图描 | 语流,,
+陈茶花,4,倒数 | 句重 | 图描 | 语流,excellent_data,51,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈茶花 倒数_segments/陈茶花 倒数_1.wav | dataset/wav/陈茶花 倒数_segments/陈茶花 倒数_2.wav | dataset/wav/陈茶花 倒数_segments/陈茶花 倒数_3.wav
+陈蕾,4,倒数 | 句重 | 图描 | 语流,excellent_data,44,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈蕾 倒数_segments/陈蕾 倒数_1.wav | dataset/wav/陈蕾 倒数_segments/陈蕾 倒数_2.wav | dataset/wav/陈蕾 句重_segments/陈蕾 句重_1.wav
+陈逸华,4,倒数 | 句重 | 图描 | 语流,excellent_data,57,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231011 陈逸华 倒数_segments/231011 陈逸华 倒数_1.wav | dataset/wav/231011 陈逸华 句重_segments/231011 陈逸华 句重_1.wav | dataset/wav/231011 陈逸华 句重_segments/231011 陈逸华 句重_2.wav
+陈金儿,4,倒数 | 句重 | 图描 | 语流,excellent_data,75,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/陈金儿 倒数_segments/陈金儿 倒数_1.wav | dataset/wav/陈金儿 倒数_segments/陈金儿 倒数_2.wav | dataset/wav/陈金儿 倒数_segments/陈金儿 倒数_3.wav
+陈锡英,0,,,65,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/陈锡英 倒数_segments/陈锡英 倒数_1.wav | dataset/wav/陈锡英 句重_segments/陈锡英 句重_1.wav | dataset/wav/陈锡英 句重_segments/陈锡英 句重_2.wav
+陈雅珍,4,倒数 | 句重 | 图描 | 语流,excellent_data,43,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231011 陈雅珍 倒数_segments/231011 陈雅珍 倒数_2.wav | dataset/wav/231011 陈雅珍 倒数_segments/231011 陈雅珍 倒数_3.wav | dataset/wav/231011 陈雅珍 倒数_segments/231011 陈雅珍 倒数_4.wav
+陶加民,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+项佳慧,4,倒数 | 句重 | 图描 | 语流,excellent_data,24,句重,2,倒数 | 图描 | 语流,,dataset/wav/231102_项佳慧 女 88岁 句重.wav_segments/231102_项佳慧 女 88岁 句重.wav_1.wav | dataset/wav/231102_项佳慧 女 88岁 句重.wav_segments/231102_项佳慧 女 88岁 句重.wav_2.wav | dataset/wav/231102_项佳慧 女 88岁 句重.wav_segments/231102_项佳慧 女 88岁 句重.wav_3.wav
+顾惜花,0,,,32,倒数 | 句重 | 语流,3,,倒数 | 句重 | 语流,dataset/wav/顾惜花 倒数_segments/顾惜花 倒数_1.wav | dataset/wav/顾惜花 倒数_segments/顾惜花 倒数_2.wav | dataset/wav/顾惜花 倒数_segments/顾惜花 倒数_3.wav
+顾满娣,0,,,112,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231115_顾满娣 女 倒数.wav_segments/231115_顾满娣 女 倒数.wav_1.wav | dataset/wav/231115_顾满娣 女 倒数.wav_segments/231115_顾满娣 女 倒数.wav_2.wav | dataset/wav/231115_顾满娣 女 句重.wav_segments/231115_顾满娣 女 句重.wav_1.wav
+顾雅鹅,4,倒数 | 句重 | 图描 | 语流,excellent_data,55,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/顾雅鹅 倒数_segments/顾雅鹅 倒数_1.wav | dataset/wav/顾雅鹅 倒数_segments/顾雅鹅 倒数_2.wav | dataset/wav/顾雅鹅 句重_segments/顾雅鹅 句重_1.wav
+颜广阔,0,,,49,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/231116_颜广阔 男 倒数_segments/231116_颜广阔 男 倒数_1.wav | dataset/wav/231116_颜广阔 男 倒数_segments/231116_颜广阔 男 倒数_2.wav | dataset/wav/231116_颜广阔 男 倒数_segments/231116_颜广阔 男 倒数_3.wav
+马包康,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+马召贵,4,倒数 | 句重 | 图描 | 语流,excellent_data,55,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_马召贵 女 倒数_segments/231127_马召贵 女 倒数_1.wav | dataset/wav/231127_马召贵 女 句重_segments/231127_马召贵 女 句重_1.wav | dataset/wav/231127_马召贵 女 句重_segments/231127_马召贵 女 句重_2.wav
+马立军,4,倒数 | 句重 | 图描 | 语流,excellent_data,43,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/马立军 倒数_segments/马立军 倒数_1.wav | dataset/wav/马立军 倒数_segments/马立军 倒数_2.wav | dataset/wav/马立军 倒数_segments/马立军 倒数_3.wav
+马维辉,3,倒数 | 句重 | 语流,only3,0,,0,倒数 | 句重 | 语流,,
+高文明,0,,,81,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/高文明 倒数_segments/高文明 倒数_1.wav | dataset/wav/高文明 倒数_segments/高文明 倒数_2.wav | dataset/wav/高文明 倒数_segments/高文明 倒数_3.wav
+高祥铭,4,倒数 | 句重 | 图描 | 语流,excellent_data,21,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231013 高祥铭 倒数_segments/231013 高祥铭 倒数_1.wav | dataset/wav/231013 高祥铭 倒数_segments/231013 高祥铭 倒数_2.wav | dataset/wav/231013 高祥铭 倒数_segments/231013 高祥铭 倒数_3.wav
+魏国安,0,,,44,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/魏国安 倒数_segments/魏国安 倒数_1.wav | dataset/wav/魏国安 倒数_segments/魏国安 倒数_2.wav | dataset/wav/魏国安 倒数_segments/魏国安 倒数_3.wav
+鲁付军,2,句重 | 语流,only2,26,句重 | 语流,2,,,dataset/wav/鲁付军 句重_segments/鲁付军 句重_1.wav | dataset/wav/鲁付军 句重_segments/鲁付军 句重_2.wav | dataset/wav/鲁付军 语流_segments/鲁付军 语流_1.wav
+黄加祥,0,,,80,倒数 | 句重 | 图描 | 语流,4,,倒数 | 句重 | 图描 | 语流,dataset/wav/黄加祥 倒数‘_segments/黄加祥 倒数‘_1.wav | dataset/wav/黄加祥 倒数‘_segments/黄加祥 倒数‘_2.wav | dataset/wav/黄加祥 倒数‘_segments/黄加祥 倒数‘_3.wav
+黄平,3,倒数 | 图描 | 语流,only3,20,倒数 | 图描 | 语流,3,,,dataset/wav/231102 黄平 倒数_segments/231102 黄平 倒数_1.wav | dataset/wav/231102 黄平 倒数_segments/231102 黄平 倒数_2.wav | dataset/wav/231102 黄平 倒数_segments/231102 黄平 倒数_3.wav
+黄新国,4,倒数 | 句重 | 图描 | 语流,excellent_data,0,,0,倒数 | 句重 | 图描 | 语流,,
+黄秀英,0,,,16,句重,1,,句重,dataset/wav/231012 黄秀英 句重_segments/231012 黄秀英 句重_1.wav | dataset/wav/231012 黄秀英 句重_segments/231012 黄秀英 句重_2.wav | dataset/wav/231012 黄秀英 句重_segments/231012 黄秀英 句重_3.wav
+黄秀魁,4,倒数 | 句重 | 图描 | 语流,excellent_data,68,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231127_黄秀魁 女 倒数_segments/231127_黄秀魁 女 倒数_1.wav | dataset/wav/231127_黄秀魁 女 倒数_segments/231127_黄秀魁 女 倒数_2.wav | dataset/wav/231127_黄秀魁 女 倒数_segments/231127_黄秀魁 女 倒数_3.wav
+黄衣服,4,倒数 | 句重 | 图描 | 语流,excellent_data,88,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_黄衣服 女  倒数_segments/231213_黄衣服 女  倒数_1.wav | dataset/wav/231213_黄衣服 女  倒数_segments/231213_黄衣服 女  倒数_2.wav | dataset/wav/231213_黄衣服 女  倒数_segments/231213_黄衣服 女  倒数_3.wav
+龚柳珠,4,倒数 | 句重 | 图描 | 语流,excellent_data,76,倒数 | 句重 | 图描 | 语流,4,,,dataset/wav/231213_龚柳珠 女 倒数_segments/231213_龚柳珠 女 倒数_1.wav | dataset/wav/231213_龚柳珠 女 倒数_segments/231213_龚柳珠 女 倒数_2.wav | dataset/wav/231213_龚柳珠 女 倒数_segments/231213_龚柳珠 女 倒数_3.wav
